@@ -7,4 +7,8 @@ class UserService {
     String findEmail(int userId) {
         return emails.get(userId);
     }
+    String getEmailDomain(int userId) {
+        String email = findEmail(userId);
+        return email.substring(email.indexOf('@') + 1);
+    }
 }
